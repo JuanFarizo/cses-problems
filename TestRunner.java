@@ -100,6 +100,6 @@ public class TestRunner {
 
     static String clip(String s) {
         s = norm(s);
-        return s.length() > 200 ? s.substring(0, 200) + "..." : s;
+        return s.length() > 300 ? s.substring(0, 300) + "..." : s;
     }
 }
